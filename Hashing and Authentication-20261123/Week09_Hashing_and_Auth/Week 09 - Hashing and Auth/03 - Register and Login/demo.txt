@@ -1,0 +1,6 @@
+alice,$2b$12$Wi6qQZLtzGjGNT9Iz1T8cOhaYbGBu739R0DynEjXc2jUd8kP3UwjO
+alice,$2b$12$pKgZAZzh8NOwjqgiJx96GeFzOb.5X2hnAlnWq4OPI7MZVBu4ZgcLy
+sara,$2b$12$So/sB5T/IO0NydeN6h/V1u5/nTUx2IZ.iscLJrBccb.ZQYV0t0Mcy
+alice,$2b$12$m/x1ZC7mhXUEox2EbFX.du1fpxO4dxbS8N01Dwfh7lRR3wSjEm.0K
+alice,$2b$12$NC0J8GU8bfK8h4Jv.1dgpOpnmV1zTQifLAFTuSy.w/dGlOs5owaA6
+sara,$2b$12$TSv4EYTfdhWL.fer.xFYD.6m9rWnQjKig82q8idfMQ8eflCFJhu8K
