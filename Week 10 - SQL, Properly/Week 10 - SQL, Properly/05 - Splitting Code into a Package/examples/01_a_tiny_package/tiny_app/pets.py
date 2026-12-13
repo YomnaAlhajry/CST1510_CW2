@@ -11,3 +11,9 @@ def get_all_pets(conn):
     cur = conn.cursor()
     cur.execute("SELECT * FROM pets")
     return cur.fetchall()
+
+
+def count_pets(conn):
+    return conn.execute(
+        "SELECT COUNT(*) FROM pets"     # counts all pets
+    ).fetchone()[0]                     # gets the number from the result

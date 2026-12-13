@@ -7,6 +7,7 @@ Run:  streamlit run 01_your_first_app.py
 import pandas as pd
 import streamlit as st
 
+
 #st.write("A dashboard someone can open without running any Python themselves.")  # AI / Data Science
 
 # --- TRY IT ------------------------------------------------------------------
