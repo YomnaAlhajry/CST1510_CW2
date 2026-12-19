@@ -1,0 +1,71 @@
+year,emirate,sector,investment_million_aed,projects_count,estimated_jobs,completion_percent,data_type
+2021,Abu Dhabi,Technology,269.4,3,2945,66,Synthetic sample - not official statistics
+2021,Abu Dhabi,Education,123.3,14,717,46,Synthetic sample - not official statistics
+2021,Dubai,Technology,311.3,5,3295,78,Synthetic sample - not official statistics
+2021,Dubai,Education,142.5,6,1803,78,Synthetic sample - not official statistics
+2021,Sharjah,Technology,172.0,14,955,64,Synthetic sample - not official statistics
+2021,Sharjah,Education,219.7,4,2601,47,Synthetic sample - not official statistics
+2021,Ajman,Technology,62.1,17,628,63,Synthetic sample - not official statistics
+2021,Ajman,Education,126.8,16,1413,42,Synthetic sample - not official statistics
+2021,Umm Al Quwain,Technology,136.5,9,1662,86,Synthetic sample - not official statistics
+2021,Umm Al Quwain,Education,76.5,5,694,46,Synthetic sample - not official statistics
+2021,Ras Al Khaimah,Technology,139.9,8,824,90,Synthetic sample - not official statistics
+2021,Ras Al Khaimah,Education,44.7,3,564,68,Synthetic sample - not official statistics
+2021,Fujairah,Technology,113.4,10,584,81,Synthetic sample - not official statistics
+2021,Fujairah,Education,157.1,16,1799,65,Synthetic sample - not official statistics
+2022,Abu Dhabi,Technology,391.5,15,4243,60,Synthetic sample - not official statistics
+2022,Abu Dhabi,Education,311.5,9,4037,82,Synthetic sample - not official statistics
+2022,Dubai,Technology,73.7,6,532,97,Synthetic sample - not official statistics
+2022,Dubai,Education,126.8,5,1367,95,Synthetic sample - not official statistics
+2022,Sharjah,Technology,96.9,6,900,52,Synthetic sample - not official statistics
+2022,Sharjah,Education,141.5,7,1231,44,Synthetic sample - not official statistics
+2022,Ajman,Technology,48.2,3,620,68,Synthetic sample - not official statistics
+2022,Ajman,Education,173.6,15,1499,89,Synthetic sample - not official statistics
+2022,Umm Al Quwain,Technology,30.5,11,172,58,Synthetic sample - not official statistics
+2022,Umm Al Quwain,Education,32.4,4,337,65,Synthetic sample - not official statistics
+2022,Ras Al Khaimah,Technology,96.4,17,1061,44,Synthetic sample - not official statistics
+2022,Ras Al Khaimah,Education,22.6,12,293,47,Synthetic sample - not official statistics
+2022,Fujairah,Technology,131.0,11,968,48,Synthetic sample - not official statistics
+2022,Fujairah,Education,175.6,5,1249,48,Synthetic sample - not official statistics
+2023,Abu Dhabi,Technology,51.3,15,310,68,Synthetic sample - not official statistics
+2023,Abu Dhabi,Education,112.9,10,1062,89,Synthetic sample - not official statistics
+2023,Dubai,Technology,187.7,11,2266,87,Synthetic sample - not official statistics
+2023,Dubai,Education,429.4,14,2677,65,Synthetic sample - not official statistics
+2023,Sharjah,Technology,270.7,16,2372,60,Synthetic sample - not official statistics
+2023,Sharjah,Education,255.6,10,1992,64,Synthetic sample - not official statistics
+2023,Ajman,Technology,53.1,7,281,90,Synthetic sample - not official statistics
+2023,Ajman,Education,82.1,15,616,100,Synthetic sample - not official statistics
+2023,Umm Al Quwain,Technology,110.0,13,909,86,Synthetic sample - not official statistics
+2023,Umm Al Quwain,Education,142.9,11,860,88,Synthetic sample - not official statistics
+2023,Ras Al Khaimah,Technology,104.1,17,1319,56,Synthetic sample - not official statistics
+2023,Ras Al Khaimah,Education,136.3,7,1243,77,Synthetic sample - not official statistics
+2023,Fujairah,Technology,146.6,9,1312,66,Synthetic sample - not official statistics
+2023,Fujairah,Education,47.8,14,241,48,Synthetic sample - not official statistics
+2024,Abu Dhabi,Technology,226.9,17,2128,55,Synthetic sample - not official statistics
+2024,Abu Dhabi,Education,356.5,10,3066,66,Synthetic sample - not official statistics
+2024,Dubai,Technology,341.3,4,2839,77,Synthetic sample - not official statistics
+2024,Dubai,Education,274.3,9,1508,88,Synthetic sample - not official statistics
+2024,Sharjah,Technology,175.0,7,1485,38,Synthetic sample - not official statistics
+2024,Sharjah,Education,146.8,13,1531,86,Synthetic sample - not official statistics
+2024,Ajman,Technology,92.2,6,796,78,Synthetic sample - not official statistics
+2024,Ajman,Education,161.6,9,1167,88,Synthetic sample - not official statistics
+2024,Umm Al Quwain,Technology,66.7,10,690,62,Synthetic sample - not official statistics
+2024,Umm Al Quwain,Education,107.8,7,1200,56,Synthetic sample - not official statistics
+2024,Ras Al Khaimah,Technology,41.8,15,309,50,Synthetic sample - not official statistics
+2024,Ras Al Khaimah,Education,168.0,12,1891,79,Synthetic sample - not official statistics
+2024,Fujairah,Technology,135.2,17,1258,96,Synthetic sample - not official statistics
+2024,Fujairah,Education,107.8,16,1169,69,Synthetic sample - not official statistics
+2025,Abu Dhabi,Technology,206.8,7,1597,70,Synthetic sample - not official statistics
+2025,Abu Dhabi,Education,292.9,11,3686,45,Synthetic sample - not official statistics
+2025,Dubai,Technology,257.6,11,1996,77,Synthetic sample - not official statistics
+2025,Dubai,Education,205.6,10,1473,67,Synthetic sample - not official statistics
+2025,Sharjah,Technology,145.4,7,743,51,Synthetic sample - not official statistics
+2025,Sharjah,Education,119.7,3,1128,51,Synthetic sample - not official statistics
+2025,Ajman,Technology,134.2,13,728,54,Synthetic sample - not official statistics
+2025,Ajman,Education,178.8,7,1015,66,Synthetic sample - not official statistics
+2025,Umm Al Quwain,Technology,204.7,6,2047,68,Synthetic sample - not official statistics
+2025,Umm Al Quwain,Education,150.1,5,1038,44,Synthetic sample - not official statistics
+2025,Ras Al Khaimah,Technology,105.3,11,715,54,Synthetic sample - not official statistics
+2025,Ras Al Khaimah,Education,197.3,16,1211,42,Synthetic sample - not official statistics
+2025,Fujairah,Technology,139.3,3,798,37,Synthetic sample - not official statistics
+2025,Fujairah,Education,214.6,13,2483,40,Synthetic sample - not official statistics

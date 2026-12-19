@@ -1,0 +1,121 @@
+incident_id,year,country,attack_type,severity,affected_users,financial_loss_aed,status,data_type
+1,2021,United States,Phishing,Medium,6394,88131.76,Resolved,Synthetic - fictional example
+2,2022,United Kingdom,Phishing,High,13431,212178.74,Resolved,Synthetic - fictional example
+3,2023,India,Malware,Critical,12452,294325.92,Resolved,Synthetic - fictional example
+4,2024,Germany,Malware,Medium,7902,62385.97,Resolved,Synthetic - fictional example
+5,2025,Japan,Ransomware,Low,4551,16781.11,Resolved,Synthetic - fictional example
+6,2021,Brazil,Ransomware,High,8442,166214.68,Resolved,Synthetic - fictional example
+7,2022,Canada,DDoS,Medium,200,149832.32,Resolved,Synthetic - fictional example
+8,2023,Australia,DDoS,Medium,7220,114172.76,Resolved,Synthetic - fictional example
+9,2024,South Africa,Data Breach,Medium,1196,42068.8,Resolved,Synthetic - fictional example
+10,2025,United Arab Emirates,Data Breach,Medium,3828,24494.41,Resolved,Synthetic - fictional example
+11,2021,Singapore,Unauthorized Access,Low,4593,58327.93,Resolved,Synthetic - fictional example
+12,2022,France,Unauthorized Access,High,9330,117904.05,Under Investigation,Synthetic - fictional example
+13,2023,United States,Phishing,Low,4949,73784.38,Resolved,Synthetic - fictional example
+14,2024,United Kingdom,Phishing,High,8493,68038.24,Resolved,Synthetic - fictional example
+15,2025,India,Malware,Low,3933,37111.57,Resolved,Synthetic - fictional example
+16,2021,Germany,Malware,Low,150,73936.02,Resolved,Synthetic - fictional example
+17,2022,Japan,Ransomware,Medium,1198,30739.12,Resolved,Synthetic - fictional example
+18,2023,Brazil,Ransomware,High,14940,165793.5,Resolved,Synthetic - fictional example
+19,2024,Canada,DDoS,Medium,2262,120712.76,Resolved,Synthetic - fictional example
+20,2025,Australia,DDoS,High,3066,129887.11,Resolved,Synthetic - fictional example
+21,2021,South Africa,Data Breach,High,4809,12038.35,Resolved,Synthetic - fictional example
+22,2022,United Arab Emirates,Data Breach,Low,1614,12927.12,Under Investigation,Synthetic - fictional example
+23,2023,Singapore,Unauthorized Access,High,9222,141925.72,Resolved,Synthetic - fictional example
+24,2024,France,Unauthorized Access,Medium,2690,100249.59,Under Investigation,Synthetic - fictional example
+25,2025,United States,Phishing,Medium,2620,13622.11,Resolved,Synthetic - fictional example
+26,2021,United Kingdom,Phishing,Medium,4532,118783.27,Resolved,Synthetic - fictional example
+27,2022,India,Malware,Medium,3358,127541.82,Resolved,Synthetic - fictional example
+28,2023,Germany,Malware,High,9099,222320.92,Under Investigation,Synthetic - fictional example
+29,2024,Japan,Ransomware,Medium,9874,113376.75,Resolved,Synthetic - fictional example
+30,2025,Brazil,Ransomware,Critical,18392,222346.39,Resolved,Synthetic - fictional example
+31,2021,Canada,DDoS,Medium,4662,48919.12,Resolved,Synthetic - fictional example
+32,2022,Australia,DDoS,Medium,8828,30184.15,Resolved,Synthetic - fictional example
+33,2023,South Africa,Data Breach,Low,2890,30708.56,Resolved,Synthetic - fictional example
+34,2024,United Arab Emirates,Data Breach,High,3135,26619.47,Resolved,Synthetic - fictional example
+35,2025,Singapore,Unauthorized Access,Low,4119,3925.83,Resolved,Synthetic - fictional example
+36,2021,France,Unauthorized Access,High,6027,223364.51,Resolved,Synthetic - fictional example
+37,2022,United States,Phishing,Low,4420,44231.56,Resolved,Synthetic - fictional example
+38,2023,United Kingdom,Phishing,Critical,5084,238930.05,Resolved,Synthetic - fictional example
+39,2024,India,Malware,Low,544,37539.76,Resolved,Synthetic - fictional example
+40,2025,Germany,Malware,Medium,9364,22949.02,Resolved,Synthetic - fictional example
+41,2021,Japan,Ransomware,Low,2275,51893.58,Resolved,Synthetic - fictional example
+42,2022,Brazil,Ransomware,Medium,6780,4645.37,Resolved,Synthetic - fictional example
+43,2023,Canada,DDoS,High,6051,25666.89,Resolved,Synthetic - fictional example
+44,2024,Australia,DDoS,Low,3302,74017.93,Under Investigation,Synthetic - fictional example
+45,2025,South Africa,Data Breach,High,12375,184171.82,Under Investigation,Synthetic - fictional example
+46,2021,United Arab Emirates,Data Breach,Medium,2472,122486.78,Resolved,Synthetic - fictional example
+47,2022,Singapore,Unauthorized Access,High,10929,186099.67,Resolved,Synthetic - fictional example
+48,2023,France,Unauthorized Access,High,8601,125529.97,Resolved,Synthetic - fictional example
+49,2024,United States,Phishing,Medium,9918,33893.62,Resolved,Synthetic - fictional example
+50,2025,United Kingdom,Phishing,Medium,9564,126163.32,Resolved,Synthetic - fictional example
+51,2021,India,Malware,High,13029,119334.99,Resolved,Synthetic - fictional example
+52,2022,Germany,Malware,Medium,6556,46129.94,Resolved,Synthetic - fictional example
+53,2023,Japan,Ransomware,Medium,7210,111103.2,Resolved,Synthetic - fictional example
+54,2024,Brazil,Ransomware,Medium,9466,135938.89,Resolved,Synthetic - fictional example
+55,2025,Canada,DDoS,Medium,7448,14267.13,Under Investigation,Synthetic - fictional example
+56,2021,Australia,DDoS,Low,2723,20875.31,Resolved,Synthetic - fictional example
+57,2022,South Africa,Data Breach,High,9495,73349.19,Under Investigation,Synthetic - fictional example
+58,2023,United Arab Emirates,Data Breach,High,13098,83904.28,Under Investigation,Synthetic - fictional example
+59,2024,Singapore,Unauthorized Access,Low,2586,69693.58,Resolved,Synthetic - fictional example
+60,2025,France,Unauthorized Access,Medium,6850,123991.21,Under Investigation,Synthetic - fictional example
+61,2021,United States,Phishing,Low,4919,73399.07,Under Investigation,Synthetic - fictional example
+62,2022,United Kingdom,Phishing,Medium,6512,129211.73,Resolved,Synthetic - fictional example
+63,2023,India,Malware,Critical,16928,246651.55,Resolved,Synthetic - fictional example
+64,2024,Germany,Malware,High,6291,110782.89,Resolved,Synthetic - fictional example
+65,2025,Japan,Ransomware,Low,2849,55223.49,Under Investigation,Synthetic - fictional example
+66,2021,Brazil,Ransomware,High,3516,89569.79,Resolved,Synthetic - fictional example
+67,2022,Canada,DDoS,Medium,8430,122595.12,Resolved,Synthetic - fictional example
+68,2023,Australia,DDoS,Medium,2824,40956.99,Resolved,Synthetic - fictional example
+69,2024,South Africa,Data Breach,Critical,9568,236103.79,Resolved,Synthetic - fictional example
+70,2025,United Arab Emirates,Data Breach,Critical,12540,274968.32,Resolved,Synthetic - fictional example
+71,2021,Singapore,Unauthorized Access,Low,2904,13176.37,Resolved,Synthetic - fictional example
+72,2022,France,Unauthorized Access,Medium,7760,109040.49,Resolved,Synthetic - fictional example
+73,2023,United States,Phishing,Low,3846,12955.96,Resolved,Synthetic - fictional example
+74,2024,United Kingdom,Phishing,Critical,17996,93620.29,Resolved,Synthetic - fictional example
+75,2025,India,Malware,Medium,9348,71653.56,Under Investigation,Synthetic - fictional example
+76,2021,Germany,Malware,Medium,9992,95270.68,Under Investigation,Synthetic - fictional example
+77,2022,Japan,Ransomware,Critical,16632,58838.2,Resolved,Synthetic - fictional example
+78,2023,Brazil,Ransomware,Medium,9816,121195.12,Under Investigation,Synthetic - fictional example
+79,2024,Canada,DDoS,Low,207,58335.95,Resolved,Synthetic - fictional example
+80,2025,Australia,DDoS,Low,734,20493.77,Under Investigation,Synthetic - fictional example
+81,2021,South Africa,Data Breach,Low,3551,22925.8,Resolved,Synthetic - fictional example
+82,2022,United Arab Emirates,Data Breach,Low,566,50127.83,Resolved,Synthetic - fictional example
+83,2023,Singapore,Unauthorized Access,Low,3774,63204.61,Resolved,Synthetic - fictional example
+84,2024,France,Unauthorized Access,High,4746,104459.36,Under Investigation,Synthetic - fictional example
+85,2025,United States,Phishing,Low,4125,19819.23,Resolved,Synthetic - fictional example
+86,2021,United Kingdom,Phishing,Medium,1584,108914.51,Resolved,Synthetic - fictional example
+87,2022,India,Malware,Critical,12292,181791.28,Resolved,Synthetic - fictional example
+88,2023,Germany,Malware,Medium,7524,5918.53,Resolved,Synthetic - fictional example
+89,2024,Japan,Ransomware,Low,1648,48703.37,Resolved,Synthetic - fictional example
+90,2025,Brazil,Ransomware,High,4143,172466.57,Resolved,Synthetic - fictional example
+91,2021,Canada,DDoS,Low,4694,38488.87,Resolved,Synthetic - fictional example
+92,2022,Australia,DDoS,Medium,3558,49702.44,Resolved,Synthetic - fictional example
+93,2023,South Africa,Data Breach,High,1644,77954.98,Under Investigation,Synthetic - fictional example
+94,2024,United Arab Emirates,Data Breach,Low,3042,53929.08,Resolved,Synthetic - fictional example
+95,2025,Singapore,Unauthorized Access,Critical,964,268753.69,Resolved,Synthetic - fictional example
+96,2021,France,Unauthorized Access,High,13704,141467.33,Under Investigation,Synthetic - fictional example
+97,2022,United States,Phishing,Medium,8510,84444.77,Under Investigation,Synthetic - fictional example
+98,2023,United Kingdom,Phishing,Medium,2588,33531.11,Under Investigation,Synthetic - fictional example
+99,2024,India,Malware,Low,657,74169.19,Resolved,Synthetic - fictional example
+100,2025,Germany,Malware,High,10587,142085.71,Under Investigation,Synthetic - fictional example
+101,2021,Japan,Ransomware,Low,3136,24720.41,Resolved,Synthetic - fictional example
+102,2022,Brazil,Ransomware,Low,1288,35822.81,Resolved,Synthetic - fictional example
+103,2023,Canada,DDoS,Low,4319,4144.64,Resolved,Synthetic - fictional example
+104,2024,Australia,DDoS,High,1233,45448.56,Resolved,Synthetic - fictional example
+105,2025,South Africa,Data Breach,Critical,19168,38439.56,Resolved,Synthetic - fictional example
+106,2021,United Arab Emirates,Data Breach,Low,2932,64187.55,Under Investigation,Synthetic - fictional example
+107,2022,Singapore,Unauthorized Access,Low,1051,54559.79,Under Investigation,Synthetic - fictional example
+108,2023,France,Unauthorized Access,Low,3513,7104.53,Resolved,Synthetic - fictional example
+109,2024,United States,Phishing,Medium,2226,143470.79,Resolved,Synthetic - fictional example
+110,2025,United Kingdom,Phishing,Low,840,31451.16,Resolved,Synthetic - fictional example
+111,2021,India,Malware,High,6654,70576.82,Resolved,Synthetic - fictional example
+112,2022,Germany,Malware,Low,1027,48412.43,Resolved,Synthetic - fictional example
+113,2023,Japan,Ransomware,High,3414,162512.35,Resolved,Synthetic - fictional example
+114,2024,Brazil,Ransomware,Low,3432,55424.02,Resolved,Synthetic - fictional example
+115,2025,Canada,DDoS,High,360,66947.22,Resolved,Synthetic - fictional example
+116,2021,Australia,DDoS,Medium,8020,22467.57,Under Investigation,Synthetic - fictional example
+117,2022,South Africa,Data Breach,Critical,6708,107889.67,Under Investigation,Synthetic - fictional example
+118,2023,United Arab Emirates,Data Breach,Low,3081,31068.08,Under Investigation,Synthetic - fictional example
+119,2024,Singapore,Unauthorized Access,High,12561,138172.22,Under Investigation,Synthetic - fictional example
+120,2025,France,Unauthorized Access,Medium,5036,111289.47,Under Investigation,Synthetic - fictional example
